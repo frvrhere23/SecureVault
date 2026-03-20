@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #6366f1;
+  --secondary: #ec4899;
+}
+
+@layer components {
+  .btn-submit {
+    @apply w-full bg-indigo-600 font-semibold py-2.5 rounded-lg text-white hover:bg-indigo-700 transition duration-300;
+  }
+}

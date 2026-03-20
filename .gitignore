@@ -1,0 +1,42 @@
+# Dependency directories
+node_modules/
+
+# MongoDB / NoSQL
+data/
+db/
+mongod.log
+mongodb.log
+
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Diagnostic reports (https://nodejs.org/api/report.html)
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE / Editor folders
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Client-specific (if handled from root)
+client/node_modules/
+client/dist/
+client/dist-ssr/
+client/.env*
